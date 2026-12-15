@@ -192,7 +192,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 script = ExtResource("1_508ok")
 
 [node name="WeaponManager" type="Node3D" parent="Camera3D" unique_id=1061243025]
-transform = Transform3D(0.5501514, 0, 0, 0, 0.47614992, 0, 0, 0, 4.43562, 0.49085635, -0.3566792, -1.1030991)
+transform = Transform3D(0.5501514, 0, 0, 0, 0.47528192, 0.26770684, 0, -0.028737491, 4.427534, 0.49085635, -0.3566792, -1.1030991)
 script = ExtResource("3_ixbpm")
 
 [node name="Weapons" type="Node3D" parent="Camera3D/WeaponManager" unique_id=365803959]

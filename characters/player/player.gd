@@ -32,9 +32,9 @@ func _input(event):
 		camera_3d.rotation_degrees.x = clamp(camera_3d.rotation_degrees.x, -90, 85)
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			weapon_manager.switch_to_previous_weapon()
-		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
 			weapon_manager.switch_to_next_weapon()
+		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+			weapon_manager.switch_to_previous_weapon()
 	if event is InputEventKey and event.pressed and event.keycode in HOTKEYS:
 		weapon_manager.switch_to_weapon_slot(HOTKEYS[event.keycode])
 			

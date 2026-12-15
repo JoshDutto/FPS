@@ -5,8 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://b663u5rstlas8" path="res://Environment/rock_pillar.tscn" id="3_dwbse"]
 [ext_resource type="PackedScene" uid="uid://b1b6icoacgqmd" path="res://Environment/sand.tscn" id="4_pkg7o"]
 [ext_resource type="PackedScene" uid="uid://c7nyqyl3k3mlc" path="res://characters/player/player.tscn" id="5_036b0"]
-[ext_resource type="PackedScene" uid="uid://bubmxxfpuu56d" path="res://Environment/Assets/Lamppost.glb" id="5_pkg7o"]
 [ext_resource type="PackedScene" uid="uid://c8g2igd1qxan1" path="res://Environment/Assets/Stump.glb" id="6_dwbse"]
+[ext_resource type="PackedScene" uid="uid://bi4g6n01ux624" path="res://Environment/lamppost.tscn" id="7_pkg7o"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_aqk2v"]
 
@@ -179,7 +179,6 @@ environment = SubResource("Environment_dwbse")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1768232755]
 transform = Transform3D(1, 0, 0, 0, -0.73389584, 0.67926204, 0, -0.67926204, -0.73389584, 59, 55.238464, 0)
-visible = false
 shadow_enabled = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="DirectionalLight3D" unique_id=846845399]
@@ -192,5 +191,5 @@ transform = Transform3D(-0.38891497, 0, -0.92127365, 0, 1, 0, 0.92127365, 0, -0.
 [node name="Stump" parent="." unique_id=980885516 instance=ExtResource("6_dwbse")]
 transform = Transform3D(0.385, 0, 0, 0, 0.385, 0, 0, 0, 0.385, 56, 1, -12)
 
-[node name="Lamppost" parent="." unique_id=1137001035 instance=ExtResource("5_pkg7o")]
-transform = Transform3D(0.24, 0, 0, 0, 0.24, 0, 0, 0, 0.24, 42, 0, -16)
+[node name="Lamppost" parent="." unique_id=721773769 instance=ExtResource("7_pkg7o")]
+transform = Transform3D(0.28388315, 0, 0, 0, 0.28388315, 0, 0, 0, 0.28388315, 41.88117, 0.075176954, -16.15452)
