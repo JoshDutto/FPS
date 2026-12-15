@@ -7,7 +7,7 @@ data = PackedVector3Array(4.8733, 0.1856, -5.0042, 10, 0, -10, 10, 0, -5.0002, 4
 
 [node name="Sand" unique_id=1755596512 instance=ExtResource("1_pyqby")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Sand" parent_id_path=PackedInt32Array(273918440) index="0" unique_id=38377108]
+[node name="StaticBody3D" type="StaticBody3D" parent="Sand" parent_id_path=PackedInt32Array(1980373140) index="0" unique_id=38377108]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Sand/StaticBody3D" index="0" unique_id=562216278]
 shape = SubResource("ConcavePolygonShape3D_hb7mr")

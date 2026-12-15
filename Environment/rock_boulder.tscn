@@ -7,7 +7,7 @@ data = PackedVector3Array(0.113199994, 3.1534998, 0.0150999995, -3.0225, 2.8573,
 
 [node name="RockBoulder" unique_id=154343432 instance=ExtResource("1_o4dbi")]
 
-[node name="BigRock" parent="." index="0" unique_id=2002500947]
+[node name="BigRock" parent="." index="0" unique_id=973549605]
 transform = Transform3D(0.99492294, 0.09999799, 0.011345599, -0.09907195, 0.99300224, -0.06427708, -0.017693795, 0.06282678, 0.99786794, 0.21570301, -0.24787378, -0.038223267)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="BigRock" index="0" unique_id=78555259]

@@ -7,7 +7,7 @@ data = PackedVector3Array(-0.013599999, 29.3625, 0.0150999995, -0.3371, 29.036, 
 
 [node name="RockPillar" unique_id=657248183 instance=ExtResource("1_q3ya2")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="RockPillar" parent_id_path=PackedInt32Array(1786503441) index="0" unique_id=1240461941]
+[node name="StaticBody3D" type="StaticBody3D" parent="RockPillar" parent_id_path=PackedInt32Array(1338583733) index="0" unique_id=1240461941]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="RockPillar/StaticBody3D" index="0" unique_id=1070468999]
 shape = SubResource("ConcavePolygonShape3D_nntrf")

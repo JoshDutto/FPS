@@ -7,7 +7,7 @@ data = PackedVector3Array(0.22389999, 29.3625, 0.24669999, -0.5481, 29.036, 11.6
 
 [node name="RockCliff" unique_id=682807754 instance=ExtResource("1_2cwj3")]
 
-[node name="RockCliff" parent="." index="0" unique_id=2143431556]
+[node name="RockCliff" parent="." index="0" unique_id=203230512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2828255, 2.985981, 0.7997513)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockCliff" index="0" unique_id=2093435446]
