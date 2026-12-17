@@ -14,24 +14,115 @@
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_508ok"]
 
-[sub_resource type="Animation" id="Animation_gqopd"]
+[sub_resource type="Animation" id="Animation_3t07l"]
+resource_name = "Attack"
+length = 0.5
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.4413518, -0.58046174, 0.10745175), Vector3(-0.4413518, 0.44668627, 0.10745175), Vector3(-1.3859822, -1.4158219, 0.04262035), Vector3(-0.4413518, -0.58046174, 0.10745175)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("..:quaternion")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Quaternion(6.8954115e-18, 1, -9.947598e-13, -4.371139e-08), Quaternion(0.23253982, 0.97258687, -1.0165607e-08, -4.2512895e-08), Quaternion(0.23253983, 0.97258687, -1.0165606e-08, -4.2512898e-08), Quaternion(6.8954115e-18, 1, -9.947598e-13, -4.371139e-08)]
+}
+
+[sub_resource type="Animation" id="Animation_on558"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
+tracks/0/path = NodePath("..:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector3(0, 0, 0)]
+"values": [Vector3(-0.4413518, -0.58046174, 0.10745175)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath(".:quaternion")
+tracks/1/path = NodePath("..:quaternion")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Quaternion(6.8954115e-18, 1, -9.947598e-13, -4.371139e-08)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_on558"]
+_data = {
+&"Attack": SubResource("Animation_3t07l"),
+&"RESET": SubResource("Animation_on558")
+}
+
+[sub_resource type="Animation" id="Animation_x5dtk"]
+resource_name = "Attack"
+length = 0.5
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Shotgun:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.38603303, 0.093233824, 0.21899876), Vector3(-0.38603303, 0.093233824, 0.43087637), Vector3(-0.38603303, 0.093233824, 0.21899876)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Shotgun:quaternion")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Quaternion(0, 0, 0, 1), Quaternion(0.09278269, 0, 0, 0.9956864), Quaternion(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_rpf03"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Shotgun:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.38603303, 0.093233824, 0.21899876)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Shotgun:quaternion")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -41,39 +132,132 @@ tracks/1/keys = {
 "values": [Quaternion(0, 0, 0, 1)]
 }
 
-[sub_resource type="Animation" id="Animation_icpky"]
-resource_name = "attack"
-length = 0.5
-step = 0.05
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3t07l"]
+_data = {
+&"Attack": SubResource("Animation_x5dtk"),
+&"RESET": SubResource("Animation_rpf03")
+}
+
+[sub_resource type="Animation" id="Animation_gqopd"]
+resource_name = "Attack"
+length = 0.06666667
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 2
+tracks/0/path = NodePath("MachineGun:position")
+tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.086137414),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(0, 0.03333334, 0.06666667),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector3(0, 0, 0), Vector3(0, 0, 0.1381657)]
+"values": [Vector3(-0.7790643, -6.0796738e-05, 0.1794124), Vector3(-0.7790643, -6.0796738e-05, 0.22998586), Vector3(-0.7790643, -6.0796738e-05, 0.1794124)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath(".:quaternion")
-tracks/1/interp = 2
+tracks/1/path = NodePath("MachineGun:quaternion")
+tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.08689767),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(0, 0.03333334, 0.06666667),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Quaternion(0, 0, 0, 1), Quaternion(0, 0, 0, 1)]
+"values": [Quaternion(-3.248184e-13, 0, 0, 1), Quaternion(-3.248184e-13, 0, 0, 1), Quaternion(-3.248184e-13, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_icpky"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MachineGun:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.7790643, -6.0796738e-05, 0.1794124)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MachineGun:quaternion")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Quaternion(-3.248184e-13, 0, 0, 1)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_58jvb"]
 _data = {
-&"RESET": SubResource("Animation_gqopd"),
-&"attack": SubResource("Animation_icpky")
+&"Attack": SubResource("Animation_gqopd"),
+&"RESET": SubResource("Animation_icpky")
+}
+
+[sub_resource type="Animation" id="Animation_58jvb"]
+resource_name = "Attack"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("RocketLauncher:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.02271998, 0.10541749, 0.01649198), Vector3(-0.022719966, 0.25643808, 0.17142445), Vector3(-0.02271998, 0.10541749, 0.01649198)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RocketLauncher:quaternion")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Quaternion(8.65374e-18, 1, -4.5474535e-13, -4.371139e-08), Quaternion(3.1794702e-09, 0.9973511, 0.072737806, -4.3595602e-08), Quaternion(8.65374e-18, 1, -4.5474535e-13, -4.371139e-08)]
+}
+
+[sub_resource type="Animation" id="Animation_8l73k"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("RocketLauncher:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.02271998, 0.10541749, 0.01649198)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RocketLauncher:quaternion")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Quaternion(8.65374e-18, 1, -4.5474535e-13, -4.371139e-08)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_aqrcq"]
+_data = {
+&"Attack": SubResource("Animation_58jvb"),
+&"RESET": SubResource("Animation_8l73k")
 }
 
 [node name="Player" type="CharacterBody3D" unique_id=1879806697]
@@ -98,30 +282,56 @@ transform = Transform3D(0.5501514, 0, 0, 0, 0.47614995, 0.0001874268, 0, -2.0112
 script = ExtResource("3_ixbpm")
 
 [node name="Weapons" type="Node3D" parent="Camera3D/WeaponManager" unique_id=365803959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41040435, 0, 0)
 
-[node name="Machete" parent="Camera3D/WeaponManager/Weapons" unique_id=343803671 instance=ExtResource("4_rpf03")]
-transform = Transform3D(-0.5, 0, -8.742278e-09, 5.2041704e-18, 0.8, -1.0913936e-11, 4.371139e-08, -1.1368684e-12, -0.1, -0.4413518, -0.5804616, 0.10745177)
+[node name="Machete" type="Node3D" parent="Camera3D/WeaponManager/Weapons" unique_id=60058882]
+transform = Transform3D(-0.5, 1.0963088e-17, -8.742278e-09, 6.938894e-18, 0.8000001, -1.9895197e-13, 4.371139e-08, -1.5916158e-12, -0.1, -0.4413518, -0.58046174, 0.10745175)
+rotation_edit_mode = 1
 
-[node name="RocketLauncher" parent="Camera3D/WeaponManager/Weapons" unique_id=661888538 instance=ExtResource("7_3t07l")]
-transform = Transform3D(-1, 0, -9.1674295e-09, 1.3877788e-17, 1, -1.4551915e-11, 8.742278e-08, -9.094947e-13, -0.10486314, -0.022720039, 0.10541773, 0.01649198)
-visible = false
+[node name="Graphics" type="Node3D" parent="Camera3D/WeaponManager/Weapons/Machete" unique_id=1795478824]
+transform = Transform3D(-2.0000002, -1.963599e-08, 1.7430284e-07, 5.9549066e-08, 1.25, 0, -8.6460204e-07, -1.4901161e-08, -10, -0.88270354, 0.7255771, 1.0745175)
 
-[node name="MachineGun" parent="Camera3D/WeaponManager/Weapons" unique_id=1420680046 instance=ExtResource("4_c6leb")]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, -9.094947e-13, 0.18, -0.4325983, -6.03199e-05, 0.14918938)
-visible = false
+[node name="Machete" parent="Camera3D/WeaponManager/Weapons/Machete/Graphics" unique_id=343803671 instance=ExtResource("4_rpf03")]
+transform = Transform3D(-0.5, -1.0338171e-20, -8.742277e-09, -3.469447e-18, 0.8, 7.275958e-12, 4.3711392e-08, -6.82121e-13, -0.10000002, -0.4413518, -0.5804616, 0.10745178)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Camera3D/WeaponManager/Weapons/Machete/Graphics" unique_id=1226347976]
+libraries/ = SubResource("AnimationLibrary_on558")
 
 [node name="Shotgun" type="Node3D" parent="Camera3D/WeaponManager/Weapons" unique_id=1895868654]
-visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 5.820766e-11, 0, -4.5474735e-13, 0.99999994, -0.27461642, 0.10104763, -4.595114e-14)
 
 [node name="Graphics" type="Node3D" parent="Camera3D/WeaponManager/Weapons/Shotgun" unique_id=1162114493]
 rotation_edit_mode = 1
 
 [node name="Shotgun" parent="Camera3D/WeaponManager/Weapons/Shotgun/Graphics" unique_id=741164857 instance=ExtResource("6_x5dtk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.15318859, -0.4344828, 0.093233824, 0.15821987)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.1531886, -0.38603303, 0.093233824, 0.21899876)
+rotation_edit_mode = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Camera3D/WeaponManager/Weapons/Shotgun/Graphics" unique_id=1915230236]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Camera3D/WeaponManager/Weapons/Shotgun/Graphics" unique_id=1029936132]
+libraries/ = SubResource("AnimationLibrary_3t07l")
+
+[node name="MachineGun" type="Node3D" parent="Camera3D/WeaponManager/Weapons" unique_id=1910705107]
+transform = Transform3D(1, 0, 0, 0, 1, 1.4551915e-10, 0, -9.094947e-13, 0.9999998, 0.1339004, 0.048250757, -5.809466e-14)
+
+[node name="Graphics" type="Node3D" parent="Camera3D/WeaponManager/Weapons/MachineGun" unique_id=1501671909]
+
+[node name="MachineGun" parent="Camera3D/WeaponManager/Weapons/MachineGun/Graphics" unique_id=1420680046 instance=ExtResource("4_c6leb")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 1.1693465e-13, 0, -4.5474575e-13, 0.18000002, -0.7790643, -6.0796738e-05, 0.1794124)
+rotation_edit_mode = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Camera3D/WeaponManager/Weapons/MachineGun/Graphics" unique_id=866345710]
 libraries/ = SubResource("AnimationLibrary_58jvb")
-autoplay = &"RESET"
+
+[node name="RocketLauncher" type="Node3D" parent="Camera3D/WeaponManager/Weapons" unique_id=1636436138]
+
+[node name="Graphics" type="Node3D" parent="Camera3D/WeaponManager/Weapons/RocketLauncher" unique_id=1334931540]
+
+[node name="RocketLauncher" parent="Camera3D/WeaponManager/Weapons/RocketLauncher/Graphics" unique_id=661888538 instance=ExtResource("7_3t07l")]
+transform = Transform3D(-1, 1.7267726e-17, -9.167426e-09, 1.7347235e-17, 1, -9.537204e-14, 8.742278e-08, -9.094907e-13, -0.10486313, -0.02271998, 0.10541749, 0.01649198)
+rotation_edit_mode = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Camera3D/WeaponManager/Weapons/RocketLauncher/Graphics" unique_id=676135449]
+libraries/ = SubResource("AnimationLibrary_aqrcq")
 
 [node name="CharacterMover" parent="." unique_id=1389627536 instance=ExtResource("3_exd8k")]
 
