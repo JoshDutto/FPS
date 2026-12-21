@@ -35,6 +35,8 @@ func _input(event):
 			weapon_manager.switch_to_next_weapon()
 		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
 			weapon_manager.switch_to_previous_weapon()
+		#if event.button_index == MOUSE_BUTTON_LEFT:
+			#weapon_manager.attack()
 	if event is InputEventKey and event.pressed and event.keycode in HOTKEYS:
 		weapon_manager.switch_to_weapon_slot(HOTKEYS[event.keycode])
 			

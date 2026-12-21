@@ -43,3 +43,6 @@ func switch_to_weapon_slot(slot_ind: int) -> bool:
 	else:
 		cur_weapon.show()
 	return true
+	
+func attack():
+	weapons.getNode("Graphics/AnimationPlayer").play("Attack")
